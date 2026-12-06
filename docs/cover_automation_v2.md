@@ -702,6 +702,16 @@ nachholt. Ganz geschlossen wird dagegen weiterhin beim Sturmschutz im Panzer-Mod
 bei "Schließen erzwingen" und über den "Rollladen schließen"-Knopf einer
 Benachrichtigung. Rollläden ohne Positions-Angabe schließen nachts immer ganz.
 
+Wer bei gekipptem Fenster schläft und den Rollladen trotzdem unten haben möchte,
+aktiviert "Nachtposition auch bei gekipptem Fenster". Gekippt zählt nachts dann wie
+geschlossen: Der Rollladen fährt nur abwärts auf die "Nachtposition bei geschlossenem
+Fenster" (bei aktivem Regenschutz höchstens auf die Regenposition), und Kippen während
+der Nacht fährt ihn nicht mehr hoch — wird ein offenes Fenster nachts gekippt, fährt er
+auf die Nachtposition herunter. Ein komplett geöffnetes Fenster bekommt weiterhin die
+"Nachtposition bei offenem Fenster", tagsüber gilt weiter die Kipp-Position. Mit
+"Öffnen wie Kippen behandeln" gilt das auch für jedes "offen" — dann nicht an Balkon-
+oder Terrassentüren verwenden (Aussperr-Gefahr).
+
 ### Frostschutz
 
 Bei Frost kann der Panzer im Kasten oder in den Führungsschienen festfrieren — fährt
@@ -993,7 +1003,8 @@ ganz.
   erzwingen" und der Benachrichtigungs-Knopf schließen weiterhin ganz. Bei gekipptem
   oder offenem Fenster fährt der Nachtmodus auf die Kipp-Position bzw. die
   Nachtposition bei offenem Fenster, auch wenn diese tiefer liegen — sie sollten daher
-  nicht unter der Nachtposition bei geschlossenem Fenster liegen. Darf ein Rollladen nie
+  nicht unter der Nachtposition bei geschlossenem Fenster liegen (oder bei gekipptem
+  Fenster "Nachtposition auch bei gekipptem Fenster" nutzen). Darf ein Rollladen nie
   ganz zufahren (z. B. wegen eines Klimaschlauchs im Fenster), diese Funktionen
   entsprechend einstellen bzw. nicht nutzen.
 - **Nachtmodus-Helfer morgens noch an:** Solange der Helfer an ist, gilt Nacht — wird
